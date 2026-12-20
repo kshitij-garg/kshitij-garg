@@ -1,114 +1,54 @@
-# Kshitij Garg 👋
+# Kshitij Garg
 
-### **Lead Technical Project & Product Manager | GenAI & High-Scale Systems**
-*Transforming Complex Systems via AI-First Automation, Systems Performance & 0-to-1 Product Delivery*
+**Lead Technical Project & Product Manager — GenAI & High-Scale Systems** · Gurugram, India
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-garg--kshitij-0A66C2?style=for-the-badge&logo=linkedin)](https://in.linkedin.com/in/garg-kshitij)
-[![Unified Live Apps Hub](https://img.shields.io/badge/Live_Apps_Hub-Explore_All_Demos-00E5FF?style=for-the-badge&logo=google-chrome)](https://kshitij-garg.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/kshitij-garg)
-[![Education](https://img.shields.io/badge/Education-IIM%20Kozhikode%20%7C%20IIIT%20Allahabad-orange?style=for-the-badge)](#-academic--professional-pedigree)
+[![Portfolio & Demos](https://img.shields.io/badge/Portfolio_%26_Demos-kshitij--garg.github.io-0f766e?style=flat-square)](https://kshitij-garg.github.io/)
+[![QuantRebalance App](https://img.shields.io/badge/Live_App-QuantRebalance-1f2937?style=flat-square)](https://kshitij-garg.github.io/quant-rebalance/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-garg--kshitij-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/garg-kshitij)
 
 ---
 
-> 🚀 **Unified Live Applications & Systems Hub:**  
-> Experience all flagship platforms running live in your browser (Sony BRAVIA 4K Apple TV Simulator with Web Audio API, QuantRebalance Portfolio Engine, Monitorian 2.0 Display Systems, and Hardware UART/SHA-1 Accelerator) via one unified portal:  
-> **👉 [https://kshitij-garg.github.io/](https://kshitij-garg.github.io/)**
+### Summary
+
+Product and strategy leader with **6.5+ years** across global travel tech (**Agoda / Booking Holdings**) and Tier-1 banking (**Citibank N.A., NatWest**). I take internal GenAI workflows and platform migrations from 0 to 1, pair experimentation with operational rigor, and build hands-on software across quantitative finance, Windows desktop utilities, Android TV systems, and digital hardware.
+
+- **GenAI & Ops Transformation:** Orchestrated 25+ GenAI-first workflow projects at Agoda; delivered ~6% cost savings (~USD 5.4M) via A/B experimentation, workflow automation, and GPT-based email handling.
+- **Systems Modernization:** Owned 36+ initiatives across APIs, Date Change & Cancellation flows, and platform consolidations (e.g., unifying siloed tools including Genesys into a central CMS, reducing context-switching latency by ~5% YoY).
+- **FinTech & Controls:** Built end-to-end SOX frameworks for trade finance and launched 4+ RPA automations supporting T+1 equity trade settlement at Citibank.
+- **Academic Foundation:** MBA, **IIM Kozhikode** (3.6/4.33, Top 7% of 473) · B.Tech ECE, **IIIT Allahabad** (9.12/10, Top 8% of 76).
 
 ---
 
-## 🚀 Executive Summary
+### Featured Projects & Interactive Demos
 
-I am a **Technical Project & Product Leader** with over 6 years of experience driving large-scale automation initiatives, GenAI-integrated platform modernization, and cross-functional operational excellence. 
+All flagship projects are open source with interactive browser walkthroughs on **[kshitij-garg.github.io](https://kshitij-garg.github.io/#demos)**:
 
-My career spans leading complex technical transformations across **Global Travel Tech (Agoda / Booking Holdings)** and **Tier-1 Global Financial Institutions (Citibank, NatWest)**:
-- **GenAI & AI-First Operational Transformation:** Architected "0 to 1" journeys of enterprise GenAI workflows, automating mission-critical customer operations and email intelligence, delivering multi-million-dollar cost efficiencies and double-digit CSAT gains.
-- **Deep Systems Modernization & Technical Debt Resolution:** Led core platform migrations, API unifications, and central CMS consolidations connecting siloed enterprise ecosystems to eliminate agent context-switching latency.
-- **FinTech & Regulatory Engineering:** Designed and launched end-to-end compliance risk frameworks and robotic process automations for global trade finance, letter-of-credit systems, and accelerated equity trade settlement ($T+1$ stock delivery).
-- **Engineering Pedigree:** Backed by a rigorous foundation in **Electronics & Communication Engineering from IIIT Allahabad** (Top 8th percentile) and an **MBA in Strategy & Product from IIM Kozhikode** (Top 7th percentile).
+| Project | Stack | What It Does | Links |
+| :--- | :--- | :--- | :--- |
+| **[Stonks](https://github.com/kshitij-garg/stonks)** | Python, Flask, SQLite, NumPy/pandas (MIT) | Unified local **QuantRebalance + Tradebook Ledger** (`127.0.0.1:5000`): concurrent Yahoo/AMFI enrichment, Wilder's RSI-14, MACD (12/26/9), multi-broker CSV parsing, conservative backtesting, deduplicated `PNL_Master.xlsx` ingestion, FIFO closed-trade analytics, unitized TWR/NAV vs Nifty 50, XIRR, Sharpe/Sortino/Max Drawdown. Ships with synthetic demo data only. | [Repo](https://github.com/kshitij-garg/stonks) · [Sandbox](https://kshitij-garg.github.io/#quant) |
+| **[QuantRebalance Web](https://github.com/kshitij-garg/quant-rebalance)** | Vanilla JS, HTML/CSS, Zero-Backend | Client-side portfolio intelligence & rebalancing SPA for Indian equities, ETFs, and mutual funds. Parses Zerodha CSV exports locally in browser memory (loads 22 synthetic demo holdings by default) with 0–100 composite scoring and tax-aware cash deployment. | [Live App](https://kshitij-garg.github.io/quant-rebalance/) · [Repo](https://github.com/kshitij-garg/quant-rebalance) |
+| **[Monitorian 2.0](https://github.com/kshitij-garg/Monitorian-2.0)** | C#, WPF, .NET 4.8, DDC/CI (MIT) | Enhanced independent continuation of emoacht's Monitorian: ~1.3 MB single-file portable Windows multi-monitor brightness & contrast utility. Free built-in CLI, global hotkeys, tray scroll OSD, scheduled day/night mode, middle-click instant blackout, 28 languages (incl. 5 Indian languages), 62 unit tests, Windows CI & CodeQL. | [v2.3.0 Release](https://github.com/kshitij-garg/Monitorian-2.0/releases/latest) · [Simulator](https://kshitij-garg.github.io/#monitorian) |
+| **[Sony BRAVIA 4K Debloater & Launcher](https://github.com/kshitij-garg/sony-bravia-vh2-debloater)** | Java, Android TV, PowerShell/ADB | Non-destructive toolkit and native Leanback launcher (`com.gathin.tvhome`, ~321 KiB APK) for Sony BRAVIA 4K VH2 (MediaTek MT5895, Android 12 Google TV). 6×4 grid with dock, Move Mode, `UsageStatsManager` sorting, synthesized wooden tap audio + mute toggle, `cgroup v2` freezer, reversible via `pm disable-user`. | [Repo](https://github.com/kshitij-garg/sony-bravia-vh2-debloater) · [Prebuilt APK](https://github.com/kshitij-garg/sony-bravia-vh2-debloater/blob/main/bin/com.gathin.tvhome-release.apk) · [Simulator](https://kshitij-garg.github.io/#tv) |
+| **[UART & SHA-1 Verilog](https://github.com/kshitij-garg/UART-Verilog)** | Verilog HDL, Modelsim / Icarus | Synthesizable full-duplex RS-232 UART transceiver (`BRG.v`, `RX.v` with 16× oversampling, `TX.v`) coupled with an 80-round FIPS PUB 180-1 SHA-1 core (`SHACore.v`, `sha1_round.v`, `w_machine.v`) and verification testbenches (`TB_UART.v`, `TB_SHA.v`). | [Repo](https://github.com/kshitij-garg/UART-Verilog) · [Visualizer](https://kshitij-garg.github.io/#uart) |
 
----
-
-## 🏆 Featured Flagship Systems & Live Simulators
-
-| Platform | Category | Impact & Technical Highlights | Live Demos |
-| :--- | :--- | :--- | :---: |
-| **[Sony BRAVIA 4K Debloater & Launcher](https://github.com/kshitij-garg/sony-bravia-vh2-debloater)** | **Embedded Systems & Consumer OS** | Re-engineered Google TV for Sony 4K Smart TVs into an ultra-snappy, zero-telemetry Apple TV-style media hub. Custom 328 KB Leanback launcher, Linux kernel `cgroup v2` freezer, Web Audio API acoustic tap synthesis, and Move Mode. Slashed RAM from 420MB to 18MB (95.7% saved). | [🎮 Live TV Simulator](https://kshitij-garg.github.io/#tv-launcher)<br>[📺 Standalone Fullscreen](https://kshitij-garg.github.io/tv-simulator/) |
-| **[QuantRebalance Portfolio Engine](https://github.com/kshitij-garg/quant-rebalance)** | **FinTech & Quantitative SaaS** | Institutional-grade multi-strategy equity & ETF portfolio rebalancing platform. 100% client-side privacy architecture (zero server storage), mathematical drift optimization, and tax-loss harvesting logic. | [📊 Live Rebalance Hub](https://kshitij-garg.github.io/#quant-rebalance)<br>[🚀 Production Web App](https://kshitij-garg.github.io/quant-rebalance/) |
-| **[Monitorian 2.0](https://github.com/kshitij-garg/Monitorian-2.0)** | **Desktop Systems & Global Utility** | Windows multi-monitor hardware brightness & contrast controller via DDC/CI I2C protocols. 300,000+ active enterprise users. Features global user hotkeys, scheduled day/night transitions, middle-click instant blackout, and 28 language localizations. | [🖥️ Live Display Simulator](https://kshitij-garg.github.io/#monitorian)<br>[⚙️ Standalone Fullscreen](https://kshitij-garg.github.io/monitorian-simulator/) |
-| **[Hardware UART & SHA-1 Crypto Core](https://github.com/kshitij-garg/UART-Verilog)** | **Digital Logic & Hardware Design** | Synthesizable Verilog HDL implementation of a full-duplex UART transceiver coupled with an 80-round SHA-1 hardware cryptographic hashing accelerator. Achieved 100 MHz timing closure on Artix-7 FPGA and 622 Mbps throughput. | [⚡ Live Oscilloscope & Digest](https://kshitij-garg.github.io/#uart)<br>[🔬 Standalone Fullscreen](https://kshitij-garg.github.io/uart-simulator/) |
+**Earlier & archive repositories:** [Code](https://github.com/kshitij-garg/Code) (C++ DSA & competitive programming, 2016–2019) · [gitprac](https://github.com/kshitij-garg/gitprac) (C++ practice, 2017–2018) · [Monitorian](https://github.com/kshitij-garg/Monitorian) (fork pointing to 2.0) · [Proton](https://github.com/kshitij-garg/Proton) (Wine/Steam Play fork, 2018).
 
 ---
 
-## 🧩 Core Competencies & Cross-Functional Toolkit
+### Experience
 
-```mermaid
-mindmap
-  root((Technical PM Leadership))
-    GenAI & Automation
-      LLM Workflow Integration
-      Document & Email Automations
-      Prompt Engineering & Evaluation
-      Production AI Validation Frameworks
-    Product & Systems Strategy
-      0-to-1 Product Lifecycle
-      Platform Migration & Tech Debt Removal
-      Unified Service Ecosystems & APIs
-      Hypothesis Testing & A/B Experimentation
-    Enterprise FinTech & Governance
-      Equity Trade Settlement & T+1 Delivery
-      Trade Risk & Compliance Frameworks
-      Treasury & Cash Flow Optimization
-      Client-Side Zero-Backend Privacy Architectures
-    Deep Technical Depth
-      Android TV OS & Linux Kernel cgroup v2
-      Hardware-Software Interfaces & DDC/CI
-      Verilog HDL & Cryptographic Pipelines
-      C# .NET, Python & Modern Web Engineering
-```
+- **Project Manager, Lead — Agoda (Booking Holdings)** · *Jan 2023 – Present*
+  - Manage a team of 2 in CEG; led 25+ GenAI workflow initiatives (~6% / ~USD 5.4M cost savings) and 36+ product, API, and migration projects.
+  - Improved CSAT by ~10% QoQ via a Customer Urgency framework at constant cost; launched centralized QA validation for production GenAI workflows.
+- **Analyst, Treasury & Trade Solutions (C10) — Citibank N.A.** · *Jul 2021 – Dec 2022*
+  - Implemented end-to-end SOX framework for Trade Risk & Control (Trade Loans, Letters of Credit) and 4+ RPA automations enabling T+1 equity settlement.
+- **Graduate Engineer — NatWest (RBS)** · *Jul 2018 – Jun 2019*
+  - Streamlined Oracle DB ETL pipelines and BI reporting for General Ledger reconciliation; awarded *Living Our Values*.
 
 ---
 
-## 🎓 Academic & Professional Pedigree
+### Connect
 
-### **Education**
-- **Indian Institute of Management (IIM), Kozhikode** — *Master of Business Administration (MBA)*
-  - **Academic Standing:** Ranked in the **Top 7th percentile** across 473 students.
-  - Specialization in Product Strategy, Technology Operations, and Business Economics.
-- **Indian Institute of Information Technology (IIIT), Allahabad** — *B.Tech in Electronics & Communication Engineering (ECE)*
-  - **Academic Standing:** Ranked in the **Top 8th percentile** across 76 students (GPA: 9.12 / 10).
-  - Focus on Digital System Design, Microprocessors, Cryptographic Hardware, and Data Structures.
-
-### **Industry Track Record**
-- **Project Manager, Lead — Agoda (Booking Holdings)** *(Jan 2023 – Present)*
-  - Spearheading AI-first transformation strategy across customer operations; managing cross-functional initiatives delivering multi-million-dollar cost savings.
-  - Led the delivery of a unified service ecosystem consolidating disparate contact platforms into a centralized CMS.
-- **Analyst, Treasury & Trade Solutions — Citibank N.A** *(Jul 2021 – Dec 2022)*
-  - Designed and executed end-to-end compliance risk frameworks across trade finance products; launched equity trade settlement automations for $T+1$ delivery.
-- **Graduate Engineer — NatWest (Royal Bank of Scotland)** *(Jul 2018 – Jun 2019)*
-  - Engineered high-throughput database ETL pipelines and automated business intelligence for general ledger reconciliation; honored with the *Living Our Values* award.
-
----
-
-## ⏱️ Chronological Project Timeline
-
-A complete timeline of open-source software, quantitative systems, and hardware engineering platforms developed over the years:
-
-| Year | Project / Platform | Domain & Stack | Focus & Impact | Links |
-| :---: | :--- | :--- | :--- | :---: |
-| **2026** | **Sony BRAVIA 4K Debloater & Apple TV Launcher** | Android TV, Java, Linux Kernel, PowerShell | Replaces bloated stock Google TV interface with a custom native 328 KB Leanback launcher, Linux `cgroup v2` freezer, Web Audio acoustic synthesis, and zero-telemetry debloater toolkit. | [Repository](https://github.com/kshitij-garg/sony-bravia-vh2-debloater) • [Live Simulator](https://kshitij-garg.github.io/#tv-launcher) |
-| **2026** | **Monitorian 2.0** | Windows Desktop, C#, WPF, Win32, DDC/CI | Multi-monitor hardware display controller with global hotkeys, scheduled day/night mode, and single-file portable deployment across 28 languages. | [Repository](https://github.com/kshitij-garg/Monitorian-2.0) • [Live Simulator](https://kshitij-garg.github.io/#monitorian) |
-| **2026** | **QuantRebalance Web Engine** | FinTech, Vanilla JS, HTML5/CSS3, Yahoo Finance | Zero-backend institutional portfolio rebalancing tool for Indian equities and ETFs with zero capital-gains tax smart cash deployment. | [Repository](https://github.com/kshitij-garg/quant-rebalance) • [Live App](https://kshitij-garg.github.io/quant-rebalance/) |
-| **2026** | **Stonks Algorithmic Core** | FinTech, Python, Statistical Backtesting | Companion quantitative engine featuring multi-asset risk parity modeling, drift tolerance bands, and automated portfolio rebalancing backtesters. | [Repository](https://github.com/kshitij-garg/stonks) |
-| **2021** | **CoWIN Vaccine Availability Scheduler** | Automation, Python, REST APIs | Multi-threaded real-time vaccine slot monitoring and notification engine built during public health peak demand. | [Repository](https://github.com/kshitij-garg/cowin_alert) |
-| **2018** | **Financial Ledger ETL & Reconciliation** | Enterprise FinTech, Oracle DB, SQL, BI | Automated data pipelines and financial reporting infrastructure for general ledger reconciliation at NatWest. | *Enterprise Platform* |
-| **2017** | **Interactive Developer Web Platform** | Frontend, HTML5, CSS3, JavaScript | Lightweight web portfolio and interactive project landing page. | [Repository](https://github.com/kshitij-garg/kshitij-garg.github.io) • [Unified Hub](https://kshitij-garg.github.io/) |
-| **2016** | **Full-Duplex UART & SHA-1 Cryptographic Accelerator** | Hardware Design, Verilog HDL, Modelsim | Synthesizable hardware digital design featuring full-duplex asynchronous serial transceiver coupled with an 80-round SHA-1 hardware hashing pipeline. | [Repository](https://github.com/kshitij-garg/UART-Verilog) • [Live Visualizer](https://kshitij-garg.github.io/#uart) |
-| **2016** | **Algorithmic Solutions & Data Structures** | Computer Science, C++, Algorithms | Comprehensive algorithmic challenge solutions covering dynamic programming, graph theory, and advanced numerical computation. | [Repository](https://github.com/kshitij-garg/Code) |
-
----
-
-## 📬 Connect & Collaborate
-
-- 💼 **LinkedIn:** [linkedin.com/in/garg-kshitij](https://in.linkedin.com/in/garg-kshitij)
-- 🌐 **GitHub:** [@kshitij-garg](https://github.com/kshitij-garg)
-- 🚀 **Unified Live Demos Portal:** [https://kshitij-garg.github.io/](https://kshitij-garg.github.io/)
+- **Portfolio & Simulators:** [https://kshitij-garg.github.io/](https://kshitij-garg.github.io/)
+- **LinkedIn:** [linkedin.com/in/garg-kshitij](https://in.linkedin.com/in/garg-kshitij)
+- **GitHub:** [@kshitij-garg](https://github.com/kshitij-garg)
